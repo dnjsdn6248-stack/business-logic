@@ -1,0 +1,2 @@
+리뷰 더보기 클릭시 upper_review_detail_item로 이동
+관리자 추천 리뷰 별점순(10개),날짜순
